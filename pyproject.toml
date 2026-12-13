@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-transcript-count-closure"
+version = "0.1.0a1"
+description = "FR: Rapprocher les totaux de pages d’un catalogue exporté | EN: Reconcile page totals in an exported catalog | ES: Conciliar totales de páginas de un catálogo exportado"
+requires-python = ">=3.11"
+license = "MIT"
+
+[project.scripts]
+mcp-transcript-count-closure = "mcp_transcript_count_closure.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["mcp_transcript_count_closure*"]

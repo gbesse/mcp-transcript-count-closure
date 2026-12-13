@@ -1,0 +1,17 @@
+{
+  "pages": [
+    {
+      "names": [
+        "a",
+        "b"
+      ],
+      "reported_total": 3
+    },
+    {
+      "names": [
+        "b"
+      ],
+      "reported_total": 3
+    }
+  ]
+}
